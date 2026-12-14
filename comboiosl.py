@@ -9,7 +9,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.utils import ImageReader
 import re, os
 from io import BytesIO
-import cv2
+#import cv2
 import numpy as np
 import insightface
 from insightface.app import FaceAnalysis
